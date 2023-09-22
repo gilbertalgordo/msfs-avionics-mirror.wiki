@@ -8,4 +8,6 @@ https://gist.github.com/gilbertalgordo
 
 [![Microsoft Defender For Devops](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/defender-for-devops.yml)
 
+[![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/msvc.yml)
+
 
