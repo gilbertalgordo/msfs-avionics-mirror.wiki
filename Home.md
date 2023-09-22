@@ -13,3 +13,5 @@ https://gist.github.com/gilbertalgordo
 
 [![CodeQL](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/github-code-scanning/codeql)
 
+[![Build and Deploy to GKE](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/google.yml/badge.svg)](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/google.yml)
+
