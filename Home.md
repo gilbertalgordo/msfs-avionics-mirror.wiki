@@ -6,3 +6,6 @@ https://gist.github.com/gilbertalgordo
 
 [![PSScriptAnalyzer](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/powershell.yml/badge.svg)](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/powershell.yml)
 
+[![Microsoft Defender For Devops](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/defender-for-devops.yml)
+
+
