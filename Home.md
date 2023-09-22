@@ -11,3 +11,5 @@ https://gist.github.com/gilbertalgordo
 [![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/msvc.yml)
 
 
+[![CodeQL](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/msfs-avionics-mirror/actions/workflows/github-code-scanning/codeql)
+
